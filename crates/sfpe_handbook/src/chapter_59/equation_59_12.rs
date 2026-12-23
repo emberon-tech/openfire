@@ -4,6 +4,10 @@
 /// this equation determines the specific flow of the route departing from
 /// the transition point.
 ///
+/// The result is not limited to the maximum specific flow Fsm of the outgoing route
+/// (Table 59.5). Where it exceeds Fsm, the handbook uses Fsm as the outgoing specific flow
+/// and a queue forms at the incoming side of the transition point.
+///
 /// # Arguments
 ///
 /// * `fs_in` - Specific flow arriving at transition point (persons/min/ft or persons/s/m)
@@ -43,6 +47,7 @@ mod tests {
     #[test]
     fn test_specific_flow_out_handbook() {
         // Handbook second-order example, step 4: (22 * 7) / 2 = 77 persons/min/ft
+        // (before the handbook limits it to Fsm = 24)
         let result = specific_flow_out(22.0, 7.0, 2.0);
         assert!((result - 77.0).abs() < 1e-6);
     }

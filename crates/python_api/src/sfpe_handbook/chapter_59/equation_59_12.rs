@@ -9,6 +9,10 @@ use openfire::sfpe_handbook::chapter_59::equation_59_12 as rust_equation_59_12;
 /// this equation determines the specific flow of the route departing from
 /// the transition point.
 ///
+/// The result is not limited to the maximum specific flow Fsm of the outgoing route
+/// (Table 59.5). Where it exceeds Fsm, the handbook uses Fsm as the outgoing specific flow
+/// and a queue forms at the incoming side of the transition point.
+///
 /// .. math::
 ///
 ///    F_{s(out)} = \frac{F_{s(in)} \cdot W_{e(in)}}{W_{e(out)}}

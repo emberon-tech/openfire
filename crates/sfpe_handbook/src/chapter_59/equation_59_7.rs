@@ -3,6 +3,10 @@
 /// This equation combines the travel speed equation (59.5) with the specific
 /// flow equation (59.6) to express specific flow directly in terms of density.
 ///
+/// The underlying speed relationship (Equation 59.5) applies for population densities between
+/// 0.54 and 3.8 persons/m² (0.05 and 0.35 persons/ft²). The function does not enforce these
+/// limits, and the result is negative when the product of a and D exceeds 1.
+///
 /// # Arguments
 ///
 /// * `a` - Unit conversion constant (0.266 for SI units, 2.86 for imperial units)

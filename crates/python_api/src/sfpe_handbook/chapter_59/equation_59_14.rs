@@ -10,6 +10,10 @@ use openfire::sfpe_handbook::chapter_59::equation_59_14 as rust_equation_59_14;
 /// in all other outgoing routes must be known. A negative result means that the other
 /// outgoing flows exceed the total incoming flow.
 ///
+/// The result is not limited to the maximum specific flow Fsm of the outgoing route
+/// (Table 59.5). Where it exceeds Fsm, the handbook uses Fsm as the outgoing specific flow
+/// and a queue forms at the incoming side of the transition point.
+///
 /// The handbook gives the general relationship as:
 ///
 /// .. math::

@@ -12,13 +12,13 @@ use openfire::sfpe_handbook::chapter_59::equation_59_16 as rust_equation_59_16;
 ///
 /// .. math::
 ///
-///    t_{esc} = t_{pe1} + t_{pe99} + t_{trav}
+///    t_{esc} = t_{p-e1} + t_{p-e99} + t_{trav}
 ///
 /// where:
 ///
 /// - :math:`t_{esc}` is the egress time for an enclosure (time units)
-/// - :math:`t_{pe1}` is the pre-evacuation time for the first people to respond, i.e. 1st percentile (time units)
-/// - :math:`t_{pe99}` is the pre-evacuation time for the last few occupants to respond, i.e. 99th percentile (time units)
+/// - :math:`t_{p-e1}` is the pre-evacuation time for the first people to respond, i.e. 1st percentile (time units)
+/// - :math:`t_{p-e99}` is the pre-evacuation time for the last few occupants to respond, i.e. 99th percentile (time units)
 /// - :math:`t_{trav}` is the time taken to traverse the distance to a place of safety (time units)
 ///
 /// Args:

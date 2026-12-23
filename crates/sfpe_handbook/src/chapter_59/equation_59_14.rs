@@ -5,6 +5,10 @@
 /// in all other outgoing routes must be known. A negative result means that the other
 /// outgoing flows exceed the total incoming flow.
 ///
+/// The result is not limited to the maximum specific flow Fsm of the outgoing route
+/// (Table 59.5). Where it exceeds Fsm, the handbook uses Fsm as the outgoing specific flow
+/// and a queue forms at the incoming side of the transition point.
+///
 /// # Arguments
 ///
 /// * `inflows` - Specific flow and effective width (Fs, We) of each incoming route (persons/min/ft and ft, or persons/s/m and m)
@@ -52,6 +56,7 @@ mod tests {
     #[test]
     fn test_specific_flow_out_general_merging() {
         // Handbook second-order example, step 6: [(24 * 2) + (18 * 2.66)] / 2.66 = 36 persons/min/ft
+        // (before the handbook limits it to Fsm = 18.5)
         let result = specific_flow_out_general(vec![(24.0, 2.0), (18.0, 2.66)], vec![], 2.66);
         assert!((result - 36.0).abs() < 0.05);
     }

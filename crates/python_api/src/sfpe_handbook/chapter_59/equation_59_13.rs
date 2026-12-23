@@ -9,17 +9,21 @@ use openfire::sfpe_handbook::chapter_59::equation_59_13 as rust_equation_59_13;
 /// such as that which occurs with the merger of a flow down a stair and the
 /// entering flow at a floor.
 ///
+/// The result is not limited to the maximum specific flow Fsm of the outgoing route
+/// (Table 59.5). Where it exceeds Fsm, the handbook uses Fsm as the outgoing specific flow
+/// and a queue forms at the incoming side of the transition point.
+///
 /// .. math::
 ///
-///    F_{s(out)} = \frac{F_{s(in1)} \cdot W_{e(in1)} + F_{s(in2)} \cdot W_{e(in2)}}{W_{e(out)}}
+///    F_{s(out)} = \frac{F_{s(in-1)} \cdot W_{e(in-1)} + F_{s(in-2)} \cdot W_{e(in-2)}}{W_{e(out)}}
 ///
 /// where:
 ///
 /// - :math:`F_{s(out)}` is the specific flow departing from transition point (persons/min/ft or persons/s/m)
-/// - :math:`F_{s(in1)}` is the specific flow of first incoming stream (persons/min/ft or persons/s/m)
-/// - :math:`W_{e(in1)}` is the effective width of first incoming stream (ft or m)
-/// - :math:`F_{s(in2)}` is the specific flow of second incoming stream (persons/min/ft or persons/s/m)
-/// - :math:`W_{e(in2)}` is the effective width of second incoming stream (ft or m)
+/// - :math:`F_{s(in-1)}` is the specific flow of first incoming stream (persons/min/ft or persons/s/m)
+/// - :math:`W_{e(in-1)}` is the effective width of first incoming stream (ft or m)
+/// - :math:`F_{s(in-2)}` is the specific flow of second incoming stream (persons/min/ft or persons/s/m)
+/// - :math:`W_{e(in-2)}` is the effective width of second incoming stream (ft or m)
 /// - :math:`W_{e(out)}` is the effective width after passing transition point (ft or m)
 ///
 /// Args:

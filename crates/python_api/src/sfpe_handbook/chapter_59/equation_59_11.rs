@@ -9,6 +9,10 @@ use openfire::sfpe_handbook::chapter_59::equation_59_11 as rust_equation_59_11;
 /// passage equation (59.10) to express time directly in terms of the fundamental
 /// parameters.
 ///
+/// The underlying speed relationship (Equation 59.5) applies for population densities between
+/// 0.54 and 3.8 persons/m² (0.05 and 0.35 persons/ft²). The function does not enforce these
+/// limits, and the result is negative when the product of a and D exceeds 1.
+///
 /// .. math::
 ///
 ///    t_p = \frac{P}{(1 - aD) \cdot k \cdot D \cdot W_e}

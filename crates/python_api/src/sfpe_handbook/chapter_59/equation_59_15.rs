@@ -13,12 +13,12 @@ use openfire::sfpe_handbook::chapter_59::equation_59_15 as rust_equation_59_15;
 ///
 /// .. math::
 ///
-///    t_{esc} = t_{pe1} + t_{trav} + t_{flow}
+///    t_{esc} = t_{p-e1} + t_{trav} + t_{flow}
 ///
 /// where:
 ///
 /// - :math:`t_{esc}` is the evacuation time for an enclosure (time units)
-/// - :math:`t_{pe1}` is the pre-evacuation time associated with the first people to respond (time units)
+/// - :math:`t_{p-e1}` is the pre-evacuation time associated with the first people to respond (time units)
 /// - :math:`t_{trav}` is the time taken to traverse the average distance to a place of safety (time units)
 /// - :math:`t_{flow}` is the time of total occupant population to flow through the most restrictive components (time units)
 ///

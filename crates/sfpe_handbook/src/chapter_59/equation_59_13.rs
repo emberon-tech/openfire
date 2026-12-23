@@ -4,6 +4,10 @@
 /// such as that which occurs with the merger of a flow down a stair and the
 /// entering flow at a floor.
 ///
+/// The result is not limited to the maximum specific flow Fsm of the outgoing route
+/// (Table 59.5). Where it exceeds Fsm, the handbook uses Fsm as the outgoing specific flow
+/// and a queue forms at the incoming side of the transition point.
+///
 /// # Arguments
 ///
 /// * `fs_in1` - Specific flow of first incoming stream (persons/min/ft or persons/s/m)
@@ -53,6 +57,7 @@ mod tests {
     #[test]
     fn test_specific_flow_out_two_inflows_handbook() {
         // Handbook second-order example, step 6: 36 persons/min/ft
+        // (before the handbook limits it to Fsm = 18.5)
         let result = specific_flow_out_two_inflows(24.0, 2.0, 18.0, 2.66, 2.66);
         assert!((result - 36.0).abs() < 0.05);
     }
