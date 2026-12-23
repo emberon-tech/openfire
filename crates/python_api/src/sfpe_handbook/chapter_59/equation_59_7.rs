@@ -29,7 +29,7 @@ use openfire::sfpe_handbook::chapter_59::equation_59_7 as rust_equation_59_7;
 ///
 /// Example:
 ///     >>> import ofire
-///     >>> result = ofire.sfpe_handbook.chapter_59.equation_59_7.specific_flow(0.266, 0.5, 1.19)
+///     >>> result = ofire.sfpe_handbook.chapter_59.equation_59_7.specific_flow(0.266, 1.0, 1.40)
 ///     >>> print(f"{result:.4f} persons/s/m")
 fn specific_flow(a: f64, d: f64, k: f64) -> PyResult<f64> {
     Ok(rust_equation_59_7::specific_flow(a, d, k))

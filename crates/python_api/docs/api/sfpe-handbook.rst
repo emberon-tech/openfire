@@ -147,6 +147,38 @@ Chapter 59
    :undoc-members:
    :show-inheritance:
 
+Equation 59.1 - Required Safe Egress Time
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. automodule:: ofire.sfpe_handbook.chapter_59.equation_59_1
+   :members:
+   :undoc-members:
+   :show-inheritance:
+
+Equation 59.2 - Escape Time
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. automodule:: ofire.sfpe_handbook.chapter_59.equation_59_2
+   :members:
+   :undoc-members:
+   :show-inheritance:
+
+Equation 59.3 - Required Safe Egress Time (Including Non-Evacuation Activities)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. automodule:: ofire.sfpe_handbook.chapter_59.equation_59_3
+   :members:
+   :undoc-members:
+   :show-inheritance:
+
+Equation 59.4 - Required Safe Egress Time (Basic Hydraulic Model)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. automodule:: ofire.sfpe_handbook.chapter_59.equation_59_4
+   :members:
+   :undoc-members:
+   :show-inheritance:
+
 Equation 59.5 - Pedestrian Travel Speed
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -219,6 +251,14 @@ Equation 59.13 - Specific Flow with Two Incoming Flows
    :undoc-members:
    :show-inheritance:
 
+Equation 59.14 - Specific Flow at a General Transition Point
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. automodule:: ofire.sfpe_handbook.chapter_59.equation_59_14
+   :members:
+   :undoc-members:
+   :show-inheritance:
+
 Equation 59.15 - Evacuation Time (Congestion Dominated)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -231,6 +271,46 @@ Equation 59.16 - Evacuation Time (No Congestion)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. automodule:: ofire.sfpe_handbook.chapter_59.equation_59_16
+   :members:
+   :undoc-members:
+   :show-inheritance:
+
+Equation 59.17 - Actual Evacuation Movement Time
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. automodule:: ofire.sfpe_handbook.chapter_59.equation_59_17
+   :members:
+   :undoc-members:
+   :show-inheritance:
+
+Equation 59.18 - Safety Margin (Factor on Evacuation Movement)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. automodule:: ofire.sfpe_handbook.chapter_59.equation_59_18
+   :members:
+   :undoc-members:
+   :show-inheritance:
+
+Equation 59.19 - Safety Margin (Factor on Behavioral Components)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. automodule:: ofire.sfpe_handbook.chapter_59.equation_59_19
+   :members:
+   :undoc-members:
+   :show-inheritance:
+
+Equation 59.20 - Safety Margin (Factor on Entire RSET)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. automodule:: ofire.sfpe_handbook.chapter_59.equation_59_20
+   :members:
+   :undoc-members:
+   :show-inheritance:
+
+Equation 59.21 - Safety Margin (Separate Safety Factors)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. automodule:: ofire.sfpe_handbook.chapter_59.equation_59_21
    :members:
    :undoc-members:
    :show-inheritance:

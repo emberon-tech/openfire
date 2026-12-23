@@ -5,6 +5,10 @@ use openfire::sfpe_handbook::chapter_59::equation_59_5 as rust_equation_59_5;
 #[pyfunction]
 /// Calculates pedestrian travel speed along a path (Equation 59.5).
 ///
+/// The linear relationship applies for population densities between 0.54 and 3.8 persons/m²
+/// (0.05 and 0.35 persons/ft²). Below this range, individuals move at their own pace; above
+/// it, the handbook assumes no movement. The function does not enforce these limits.
+///
 /// .. math::
 ///
 ///    S = k - akD
@@ -26,7 +30,7 @@ use openfire::sfpe_handbook::chapter_59::equation_59_5 as rust_equation_59_5;
 ///
 /// Example:
 ///     >>> import ofire
-///     >>> result = ofire.sfpe_handbook.chapter_59.equation_59_5.travel_speed(1.19, 0.266, 0.5)
+///     >>> result = ofire.sfpe_handbook.chapter_59.equation_59_5.travel_speed(1.40, 0.266, 1.0)
 ///     >>> print(f"{result:.3f} m/s")
 fn travel_speed(k: f64, a: f64, d: f64) -> PyResult<f64> {
     Ok(rust_equation_59_5::travel_speed(k, a, d))

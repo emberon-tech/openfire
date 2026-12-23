@@ -39,4 +39,11 @@ mod tests {
         let result = specific_flow_out(1.0, 2.0, 1.0);
         assert!((result - 2.0).abs() < 1e-6);
     }
+
+    #[test]
+    fn test_specific_flow_out_handbook() {
+        // Handbook second-order example, step 4: (22 * 7) / 2 = 77 persons/min/ft
+        let result = specific_flow_out(22.0, 7.0, 2.0);
+        assert!((result - 77.0).abs() < 1e-6);
+    }
 }

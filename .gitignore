@@ -39,3 +39,6 @@ __pycache__/
 
 # VSCode
 .vscode/
+
+# Local reference material (copyrighted, not for distribution)
+/Library/

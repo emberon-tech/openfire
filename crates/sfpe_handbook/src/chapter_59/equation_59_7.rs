@@ -33,4 +33,11 @@ mod tests {
         let result = specific_flow(0.266, 0.5, 1.4);
         assert!((result - 0.6069).abs() < 1e-6);
     }
+
+    #[test]
+    fn test_specific_flow_handbook() {
+        // Handbook second-order example, step 3: 22 persons/min/ft
+        let result = specific_flow(2.86, 0.125, 275.0);
+        assert!((result - 22.0).abs() < 0.5);
+    }
 }

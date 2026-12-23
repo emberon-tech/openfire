@@ -51,4 +51,11 @@ mod tests {
         let result = calculated_flow(0.266, 0.5, 1.40, 0.0);
         assert!((result - 0.0).abs() < 1e-6);
     }
+
+    #[test]
+    fn test_calculated_flow_handbook() {
+        // Handbook Example 1: 7/11 stair, 1.5 persons/m2, We = 1.5 m gives 1.46 persons/s
+        let result = calculated_flow(0.266, 1.5, 1.08, 1.5);
+        assert!((result - 1.46).abs() < 0.005);
+    }
 }

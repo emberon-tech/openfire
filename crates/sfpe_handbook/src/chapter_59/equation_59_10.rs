@@ -29,4 +29,11 @@ mod tests {
         let result = time_for_passage(100.0, 1.0);
         assert!((result - 100.0).abs() < 1e-6);
     }
+
+    #[test]
+    fn test_time_for_passage_handbook() {
+        // Handbook Example 1: 50 / 1.46 = 34.2 s
+        let result = time_for_passage(50.0, 1.46);
+        assert!((result - 34.2).abs() < 0.05);
+    }
 }

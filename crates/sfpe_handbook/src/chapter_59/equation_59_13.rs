@@ -49,4 +49,11 @@ mod tests {
         let result = specific_flow_out_two_inflows(1.2, 1.0, 0.8, 1.2, 2.0);
         assert!((result - 1.08).abs() < 1e-6);
     }
+
+    #[test]
+    fn test_specific_flow_out_two_inflows_handbook() {
+        // Handbook second-order example, step 6: 36 persons/min/ft
+        let result = specific_flow_out_two_inflows(24.0, 2.0, 18.0, 2.66, 2.66);
+        assert!((result - 36.0).abs() < 0.05);
+    }
 }

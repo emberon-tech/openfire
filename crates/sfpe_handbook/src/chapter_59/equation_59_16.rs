@@ -39,4 +39,11 @@ mod tests {
         let result = evacuation_time_no_congestion(15.0, 180.0, 90.0);
         assert!((result - 285.0).abs() < 1e-6);
     }
+
+    #[test]
+    fn test_evacuation_time_no_congestion_handbook() {
+        // Handbook apartment example: 1 + 24 + 0.5 + (8 * 38.2) / 187 = 27.1 min
+        let result = evacuation_time_no_congestion(1.0, 24.0, 0.5 + 8.0 * 38.2 / 187.0);
+        assert!((result - 27.1).abs() < 0.05);
+    }
 }

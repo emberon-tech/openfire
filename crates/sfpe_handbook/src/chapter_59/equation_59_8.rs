@@ -31,4 +31,11 @@ mod tests {
         let result = calculated_flow(1.3, 1.5);
         assert!((result - 1.95).abs() < 1e-6);
     }
+
+    #[test]
+    fn test_calculated_flow_handbook() {
+        // Handbook first-order example, step 2: 18.5 * 2.66 = 49.2 persons/min
+        let result = calculated_flow(18.5, 2.66);
+        assert!((result - 49.2).abs() < 0.05);
+    }
 }

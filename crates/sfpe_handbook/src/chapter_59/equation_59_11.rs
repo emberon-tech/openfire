@@ -43,4 +43,11 @@ mod tests {
         let result = time_for_passage(100.0, 0.266, 0.5, 1.40, 1.2);
         assert!((result - 137.309825891).abs() < 1e-6);
     }
+
+    #[test]
+    fn test_time_for_passage_handbook() {
+        // Handbook Example 1: 50 persons on a 7/11 stair, printed as 34.2 s using Fc rounded to 1.46
+        let result = time_for_passage(50.0, 0.266, 1.5, 1.08, 1.5);
+        assert!((result - 34.2).abs() < 0.1);
+    }
 }
